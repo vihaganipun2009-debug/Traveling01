@@ -1,0 +1,270 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nipun Travel - Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-plane-departure"></i>
+                <span>Nipun Travel</span>
+            </div>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Explore the World with Nipun Travel</h1>
+            <p class="hero-subtitle">Discover breathtaking destinations and create unforgettable memories</p>
+            <button class="btn btn-primary" id="bookBtn">
+                <i class="fas fa-calendar-check"></i> Book Now
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Popular Places</span>
+                <h2 class="section-title">Top Destinations</h2>
+                <p class="section-desc">Handpicked destinations for your next adventure</p>
+            </div>
+            <div class="destinations-grid">
+                <!-- Maldives -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&h=400&fit=crop" alt="Maldives">
+                        <div class="destination-badge">
+                            <i class="fas fa-star"></i> 4.9
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Maldives</h3>
+                        <p class="destination-location"><i class="fas fa-map-marker-alt"></i> Indian Ocean</p>
+                        <p class="destination-desc">Crystal-clear waters, overwater bungalows, and pristine white sand beaches make the Maldives a tropical paradise like no other.</p>
+                        <div class="destination-footer">
+                            <span class="price">From $1,299</span>
+                            <button class="btn btn-small" onclick="bookDestination('Maldives')">Explore</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paris -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop" alt="Paris">
+                        <div class="destination-badge">
+                            <i class="fas fa-star"></i> 4.8
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Paris</h3>
+                        <p class="destination-location"><i class="fas fa-map-marker-alt"></i> France</p>
+                        <p class="destination-desc">The City of Light awaits with its iconic Eiffel Tower, world-class museums, charming cafés, and romantic atmosphere.</p>
+                        <div class="destination-footer">
+                            <span class="price">From $899</span>
+                            <button class="btn btn-small" onclick="bookDestination('Paris')">Explore</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Japan -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&h=400&fit=crop" alt="Japan">
+                        <div class="destination-badge">
+                            <i class="fas fa-star"></i> 4.9
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Japan</h3>
+                        <p class="destination-location"><i class="fas fa-map-marker-alt"></i> East Asia</p>
+                        <p class="destination-desc">Experience the perfect blend of ancient traditions and cutting-edge technology in this captivating island nation.</p>
+                        <div class="destination-footer">
+                            <span class="price">From $1,499</span>
+                            <button class="btn btn-small" onclick="bookDestination('Japan')">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=500&h=600&fit=crop" alt="Travel">
+                    <div class="about-img-float">
+                        <div class="float-item">
+                            <i class="fas fa-users"></i>
+                            <span>10K+ Happy Travelers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Your Journey Begins Here</h2>
+                    <p>Hi, I'm <strong>Nipun</strong> — a passionate web developer and the founder of Nipun Travel. I created this platform to help travelers like you discover the world's most beautiful destinations with ease.</p>
+                    <p>At Nipun Travel, we believe that every journey should be memorable. Whether you're dreaming of tropical beaches, historic cities, or cultural adventures, we're here to make your travel dreams a reality.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Destinations</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10K+</span>
+                            <span class="stat-label">Travelers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-desc">Have questions? We'd love to hear from you!</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Email</h4>
+                            <p>hello@nipuntravel.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Location</h4>
+                            <p>123 Travel Street, City</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <i class="fas fa-user form-icon"></i>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <i class="fas fa-envelope form-icon"></i>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your dream trip..." required></textarea>
+                            <i class="fas fa-comment form-icon textarea-icon"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-plane-departure"></i>
+                        <span>Nipun Travel</span>
+                    </div>
+                    <p>Creating unforgettable travel experiences, one journey at a time.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#" onclick="bookDestination('Maldives')">Maldives</a></li>
+                        <li><a href="#" onclick="bookDestination('Paris')">Paris</a></li>
+                        <li><a href="#" onclick="bookDestination('Japan')">Japan</a></li>
+                        <li><a href="#">Bali</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Developed by Nipun</p>
+                <p>&copy; 2026 Nipun Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Message sent successfully!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>'''
